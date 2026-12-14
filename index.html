@@ -73,13 +73,13 @@ body { font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-s
   <select id="doneFilter" onchange="filterCards()">
     <option value="">全部状态</option><option value="是">已完结</option><option value="否">处理中</option>
   </select>
-  <span class="count" id="count">共 521 条记录</span>
+  <span class="count" id="count">共 522 条记录</span>
 </div>
 <div class="stats-bar">
-  <span>客户总数 <b>521</b></span>
-  <span>售后 <b>182</b> / 售前 <b>310</b></span>
-  <span>P0 <b>17</b> · P1 <b>98</b> · P2 <b>41</b> · P3 <b>365</b></span>
-  <span>已完结 <b>0</b> / 处理中 <b>521</b></span>
+  <span>客户总数 <b>522</b></span>
+  <span>售后 <b>182</b> / 售前 <b>311</b></span>
+  <span>P0 <b>17</b> · P1 <b>98</b> · P2 <b>41</b> · P3 <b>366</b></span>
+  <span>已完结 <b>0</b> / 处理中 <b>522</b></span>
   <span>邮件范围: 2026-09-01 ~ 2026-12-14</span>
 </div>
 <div class="container" id="cardContainer">
@@ -48362,8 +48362,60 @@ body { font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-s
       <a href="https://docs.google.com/spreadsheets/d/1gZjNRMRQiJoT469Tp4CWhhxlAwbn8v88hE2bBfVxDEM/edit" class="sheets-link" target="_blank">查看 Google Sheets 记录 &rarr;</a>
     </div>
   </div>
+  <div class="card" data-type="售前" data-prio="P3" data-done="否" id="6d9ea34f2d1e">
+    <div class="card-header" style="border-left: 4px solid #6c757d">
+      <div class="card-title">
+        <span class="customer-name">R*** R***</span>
+        <span class="badge" style="background:#17a2b8">售前</span>
+        <span class="badge" style="background:#6c757d">P3</span>
+        <span class="badge" style="background:#856404">处理中</span>
+      </div>
+      <div class="card-email">r***@icloud.com <span class="cust-code">编号 6d9ea3</span></div>
+      <div class="card-meta">
+        <span>首封: 2026-12-14</span><span> | </span>
+        <span>最新: 2026-12-14</span><span> | </span>
+        <span>1 条往来</span>
+        
+      </div>
+      <div class="card-tags"></div>
+    </div>
+    <div class="card-body">
+      <div class="field">
+        <div class="field-label">背景摘要</div>
+        <div class="field-value summary-box">加拿大客户R***拟购EpiPro 808nm家用设备，购前追问加规与美规插头如何选择、一百五十瓦与二百瓦的效果及安全性差异、二百瓦是否兼容当地一百二十伏插座、是否获加拿大卫生部家用认证，以及六十天退货政策是否覆盖已用设备并涉及哪些运费。</div>
+      </div>
+      <div class="field">
+        <div class="field-label">最新进展</div>
+        <div class="field-value progress-box">R***已提交插头、功率差异、电压兼容、加拿大卫生部认证与退货运费五项购前问题，我方尚未答复；当前待我方逐项提供产品与法规说明。</div>
+      </div>
+      <div class="field">
+        <div class="field-label toggler" onclick="toggleTimeline('tl_6d9ea34f2d1e')">
+          历史沟通记录
+          <span class="tl-toggle-icon" id="icon_tl_6d9ea34f2d1e">&#9654;</span>
+          <span class="tl-hint">(1 条要点)</span>
+        </div>
+        <div class="timeline-container tl-collapsed" id="tl_6d9ea34f2d1e">
+          <div class="tl-legend">
+            <span class="legend-item"><span class="legend-dot" style="background:#007bff"></span> 客户</span>
+            <span class="legend-item"><span class="legend-dot" style="background:#28a745"></span> ViQure</span>
+          </div>
+          
+    <div class="tl-entry" data-side="left">
+      <div class="tl-bubble">
+        <div class="tl-header">
+          <span class="tl-date">2026-12-14 10:09:16</span>
+          <span class="tl-sender" style="background:#e3f2fd; color:#1565c0;">客户</span>
+        </div>
+        <div class="tl-text">R***购前咨询加拿大使用EpiPro 808nm，追问应选加规还是美规插头、一百五十瓦与二百瓦在效果安全性上的差异、二百瓦是否兼容当地一百二十伏插座、是否获加拿大卫生部家用认证，以及六十天退款是否覆盖已用设备并涉及哪些运费。</div>
+      </div>
+    </div>
+        </div>
+      </div>
+      <a href="https://docs.google.com/spreadsheets/d/1gZjNRMRQiJoT469Tp4CWhhxlAwbn8v88hE2bBfVxDEM/edit" class="sheets-link" target="_blank">查看 Google Sheets 记录 &rarr;</a>
+    </div>
+  </div>
 </div>
-<div class="updated">数据更新于 2026-12-14 10:32 · 由邮件自动同步生成</div>
+<div class="updated">数据更新于 2026-12-14 10:42 · 由邮件自动同步生成</div>
 <script>
 function filterCards() {
   var q = document.getElementById('searchInput').value.toLowerCase();
@@ -48382,7 +48434,7 @@ function filterCards() {
     c.style.display = ok ? '' : 'none';
     if (ok) visible++;
   }
-  document.getElementById('count').textContent = '显示 ' + visible + ' / 521 条记录';
+  document.getElementById('count').textContent = '显示 ' + visible + ' / 522 条记录';
 }
 function toggleTimeline(id) {
   var tl = document.getElementById(id);
